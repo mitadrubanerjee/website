@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node scripts/generate-gallery.mjs",
+  "outputDirectory": ".",
+  "framework": null
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mitadrubanerjeechowdhury.com/sitemap.xml
